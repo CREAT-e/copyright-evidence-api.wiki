@@ -5,3 +5,8 @@ An example of this can be seen by appending ?action=raw to any of the pages on t
 Here, you can see how bullet point lists on the wiki are defined, etc, as well as citation information.
 
 They must be imposing structure over the data somehow... ('semantic drilldown' leads to this page: http://www.copyrightevidence.org/evidence-wiki/index.php/Special:BrowseData/Studies?_single=)
+
+Semantic Mediawiki
+
+https://www.semantic-mediawiki.org/wiki/Semantic_MediaWiki
+https://www.semantic-mediawiki.org/wiki/Ask_API
