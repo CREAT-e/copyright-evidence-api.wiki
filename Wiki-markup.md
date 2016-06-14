@@ -6,7 +6,7 @@ Here, you can see how bullet point lists on the wiki are defined, etc, as well a
 
 They must be imposing structure over the data somehow... ('semantic drilldown' leads to this page: http://www.copyrightevidence.org/evidence-wiki/index.php/Special:BrowseData/Studies?_single=)
 
-Semantic Mediawiki
+== Semantic Mediawiki ==
 
 Visualisation pages uses 'Ask' API (which must query the semantic mediawiki api.)
 http://www.copyrightevidence.org/evidence-wiki/index.php/Example_Visualisations?action=raw
